@@ -1,0 +1,36 @@
+{
+  "name": "orne-pluie",
+  "version": "7.2.0",
+  "description": "ORNE // PLUIE — Zero-backend 3-in-1 Web 3D F1 Wet Racing Platform (L1 Livery Showroom + GPU Path Tracing, L2 60s Race Replay, L3 Playable Wet F1 Sim)",
+  "license": "MIT",
+  "homepage": "https://orne-pluie.yy04521296.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yangdaizhu04-cmd/orne-pluie.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "verify:preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "deploy:cf": "npm run build && cf deploy ./dist",
+    "deploy:vercel": "npm run build && npx vercel --prod"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.172.0",
+    "three-gpu-pathtracer": "^0.0.23",
+    "three-mesh-bvh": "^0.8.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.172.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

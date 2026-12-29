@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.wrangler/
+.cloudflare/
+.graphflow/
+.env
+.env.*
+*.local
+.DS_Store
+scripts/_tmp_sfx/
